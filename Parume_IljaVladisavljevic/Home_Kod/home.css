@@ -1,0 +1,614 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  color: aliceblue;
+  font-family: "Sekuya", serif;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('Hero.jpeg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 290px;
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 500px;
+}
+
+.hero-title {
+  font-size: 70px;
+  line-height: 1.1;
+  margin-bottom: 10px;
+  font-weight: normal;
+  letter-spacing: 2px;
+  display: flex;
+}
+
+.hero-linija {
+  width: 60px;
+  height: 1px;
+  background: rgba(168, 146, 19, 0.6);
+  margin: 20px auto;
+}
+
+.hero-btn {
+  padding: 15px 40px;
+  background: rgba(168, 146, 19, 0.8); 
+  color: white;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: transform 0.8s ease;
+}
+
+.hero-btn:hover {
+  background: rgba(203, 172, 0, 1);
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  transform: scale(1.10);
+}
+
+.main-header {
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 5%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 30px;
+  letter-spacing: 8px;
+  font-weight: bold;
+  color: rgb(168, 146, 19);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.nav-links a, .nav-meta a {
+  color: aliceblue;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 15px;
+  letter-spacing: 3px;
+  margin: 0 15px;
+}
+
+.nav-links a:hover, .nav-meta a:hover {
+  color: rgb(168, 146, 19);
+}
+
+.kategorije {
+  display: flex;
+  height: 500px;
+  width: 100%;
+  background: #000;
+  gap: 1px;
+}
+
+.kartica {
+  flex: 1; 
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end; 
+  justify-content: center;
+  padding-bottom: 40px;
+}
+
+.BgKartice {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.8s ease;
+  filter: brightness(0.6); 
+}
+
+
+.for-him { background-image: url('man.jpg'); }
+.for-her { background-image: url('woman.jpg'); }
+.unisex { background-image: url('unisex.jpg'); }
+
+
+.Kinfo {
+  position: relative;
+  text-align: center;
+}
+
+.Kinfo h3 {
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+
+
+.kartica:hover .BgKartice {
+  transform: scale(1.05); 
+  filter: brightness(0.8);
+}
+
+.kartica {
+    text-decoration: none; 
+}
+
+.kartica h3 {
+    color: aliceblue !important; 
+}
+
+@keyframes pocetniFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.sajt-home {
+    animation: pocetniFadeIn 2s ease-out forwards;
+}
+
+.brand-story {
+    padding: 80px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('Background.png') center/cover no-repeat;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.story-content {
+    max-width: 700px;
+}
+
+.story-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 4px;
+    color: #d4d4d4;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.story-content h2 {
+    font-size: 2.5rem;
+    color: #c4c4c4;
+    margin: 15px 0 25px 0;
+    line-height: 1.2;
+    padding-bottom: 20px;
+}
+
+.story-content p {
+    font-size: 1.1rem;
+    color: #b0b0b0;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.story-features {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 30px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature span {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.feature p {
+    margin: 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #a4a4a4;
+}
+
+.main-footer {
+    background-color: #111; 
+    color: aliceblue;
+    padding: 60px 20px 20px 20px;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-brand {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-brand h3 {
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    color: #d1d1d1;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 150px;
+}
+
+.footer-links h4 {
+    margin-bottom: 5px;
+    color: #fff;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: aliceblue; 
+}
+
+.footer-bottom {
+    margin-top: 5px;
+    padding-top: 20px;
+    border-top: 1px solid #222;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+
+@media (max-width: 600px) {
+    .story-content h2 {
+        font-size: 1.8rem;
+    }
+    .story-features {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+.about-page {
+    padding-top: 100px;
+    background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.85)), url('Background.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.about-hero {
+    background: transparent; 
+    text-align: center;
+    padding: 40px 20px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-hero h1 {
+    font-size: 3.5rem;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin: 0 0 15px 0;
+}
+
+.about-hero p {
+    color: #aaa;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.about-content {
+    max-width: 750px; 
+    margin: 0 auto; 
+    padding: 60px 20px;
+    text-align: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('Background.png') center/cover no-repeat;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    line-height: 1.8; 
+    color: #ccc; 
+    margin-bottom: 25px;
+    text-align: center; 
+}
+
+@keyframes pocetniFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.contact {
+    animation: pocetniFadeIn 2s ease-out forwards;
+}
+
+.contact-page {
+    padding: 120px 20px 80px 20px; 
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('Background.png') center/cover no-repeat;
+}
+
+.contact-container {
+    display: flex;
+    max-width: 1000px;
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.contact-info {
+    flex: 1;
+    background-color: #111;
+    color: aliceblue;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-info h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.info-details {
+    margin-top: 40px;
+}
+
+.info-details p {
+    margin: 15px 0;
+    color: aliceblue;
+}
+
+.contact-form-wrapper {
+    flex: 1.2;
+    padding: 50px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input, 
+.form-group textarea {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #fafafa;
+    transition: border 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #111; 
+    background-color: #fff;
+}
+
+.contact-btn {
+    padding: 15px;
+    background-color: #111;
+    color: aliceblue;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.contact-btn:hover {
+    background-color: #333;
+}
+
+.nav-meta a.active {
+    border-bottom: 2px solid aliceblue;
+    padding-bottom: 4px;
+}
+
+@keyframes pocetniFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.about {
+    animation: pocetniFadeIn 2s ease-out forwards;
+}
+
+
+@media (max-width: 768px) {
+    
+    img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    }
+
+    .hero-title {
+        font-size: 40px;
+        justify-content: center;
+    }
+    
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 5%;
+    }
+    
+    .logo {
+        font-size: 24px;
+        order: -1; 
+    }
+    
+    .nav-links a, .nav-meta a {
+        font-size: 13px;
+        margin: 0 8px;
+        letter-spacing: 1px;
+    }
+
+ 
+    .hero {
+        padding-left: 0 !important; 
+        justify-content: center;  
+        text-align: center;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    
+    .hero-content {
+        max-width: 90%;
+        padding: 0 20px;
+    }
+
+
+    .kategorije {
+        display: flex;
+        flex-direction: column; 
+        height: auto;          
+    }
+    
+    .kartica {
+        height: 350px;         
+        width: 100%;
+    }
+
+    .story-content h2 {
+        font-size: 1.8rem;
+    }
+    
+    .story-features {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+  
+    .about-hero h1 {
+        font-size: 2.2rem;
+    }
+    
+    .about-content {
+        padding: 40px 15px;
+        width: 90%;
+    }
+
+    /* 7. Kontakt Stranica */
+    .contact-page {
+        padding-top: 160px; 
+    }
+    
+    .contact-container {
+        flex-direction: column; 
+        width: 95%;
+    }
+    
+    .contact-info, .contact-form-wrapper {
+        padding: 30px 20px;
+    }
+    
+    .contact-info h2 {
+        font-size: 2rem;
+    }
+
+    /* 8. Footer prilagođavanje */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .footer-links {
+        align-items: center;
+    }
+}
